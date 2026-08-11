@@ -2,8 +2,8 @@ import streamlit as st
 import pickle as pkl
 import pandas as pd
 
-model = pkl.load(open("model.pkl", "rb"))
-scaler = pkl.load(open("scaler.pkl", "rb"))
+model = pkl.load(open("models/model.pkl", "rb"))
+scaler = pkl.load(open("models/scaler.pkl", "rb"))
 
 st.header("Loan Prediction App")
 
